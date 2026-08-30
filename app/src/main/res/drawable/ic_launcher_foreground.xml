@@ -1,0 +1,70 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    
+    <!-- Document Base Sheet -->
+    <path
+        android:pathData="M34,26 C34,23.8 35.8,22 38,22 L62,22 L74,34 L74,82 C74,84.2 72.2,86 70,86 L38,86 C35.8,86 34,84.2 34,82 Z"
+        android:fillColor="#F8FAFC" />
+
+    <!-- Folded Corner Shadow & Tab -->
+    <path
+        android:pathData="M62,22 L62,32 C62,33.1 62.9,34 64,34 L74,34 Z"
+        android:fillColor="#CBD5E1" />
+
+    <!-- Content Lines inside document -->
+    <path
+        android:pathData="M42,42 L66,42 M42,50 L66,50 M42,58 L56,58"
+        android:strokeWidth="2.5"
+        android:strokeColor="#94A3B8"
+        android:strokeLineCap="round" />
+
+    <!-- PDF Red Accent Badge / Ribbon -->
+    <path
+        android:pathData="M28,62 C28,59.8 29.8,58 32,58 L62,58 C64.2,58 66,59.8 66,62 L66,74 C66,76.2 64.2,78 62,78 L32,78 C29.8,78 28,76.2 28,74 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:startX="28"
+                android:startY="58"
+                android:endX="66"
+                android:endY="78"
+                android:type="linear">
+                <item android:color="#EF4444" android:offset="0.0" />
+                <item android:color="#DC2626" android:offset="1.0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- PDF Text Cutout / Highlights on Badge -->
+    <!-- 'P' -->
+    <path
+        android:pathData="M34,64 L34,72 M34,64 L37.5,64 C38.5,64 39.5,64.8 39.5,66 C39.5,67.2 38.5,68 37.5,68 L34,68"
+        android:strokeWidth="1.8"
+        android:strokeColor="#FFFFFF"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+
+    <!-- 'D' -->
+    <path
+        android:pathData="M43,64 L43,72 M43,64 L46,64 C47.5,64 48.8,65.5 48.8,68 C48.8,70.5 47.5,72 46,72 L43,72"
+        android:strokeWidth="1.8"
+        android:strokeColor="#FFFFFF"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+
+    <!-- 'F' -->
+    <path
+        android:pathData="M53,64 L53,72 M53,64 L58,64 M53,67.8 L57,67.8"
+        android:strokeWidth="1.8"
+        android:strokeColor="#FFFFFF"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+
+    <!-- Star / Magic Conversion Sparkle -->
+    <path
+        android:pathData="M73,46 L74.2,49.2 L77.5,50.5 L74.2,51.8 L73,55 L71.8,51.8 L68.5,50.5 L71.8,49.2 Z"
+        android:fillColor="#38BDF8" />
+</vector>

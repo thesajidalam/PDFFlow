@@ -1,0 +1,6 @@
+{
+  "name": "PDF Studio",
+  "description": "Modern all-in-one PDF maker with conversion, merge, split, watermark, page tools and cloud storage integration.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
